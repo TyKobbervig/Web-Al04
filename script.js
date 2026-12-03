@@ -1,47 +1,56 @@
-// Variables
-
-let sandwichCount = 3;
-let ingredientsAvailable = true;
-
-// Function to calculate sandwiches
-
-function calculateSlicesNeeded(count) {
-    return count * 2;
+function getCookingTips() {
+    return [
+        "Spread the peanut butter first for easier assembly!",
+        "Use fresh bread for the best sandwich texture.",
+        "Keep ingredients organized before starting.",
+        "Clean up as you go while cooking."
+    ];
 }
 
-// Function with condition
+function chooseRandomTip(tips) {
+    const index = Math.floor(Math.random() * tips.length);
 
-function checkIngredients(available) {
-    if (available) {
-        console.log("Ingredients are available.");
-    } else {
-        console.log("Ingredients are not available.");
-    }
+    console.log("Random index selected:", index);
+
+    return tips[index];
 }
 
-// Additional function (Thursday refinement)
+function displayTip(message) {
+    const messageElement =
+        document.getElementById("message");
 
-function displaySandwichPlan(count) {
-    const slicesNeeded = calculateSlicesNeeded(count);
+    console.log("Displaying message:", message);
 
-    if (count === 1) {
-        console.log(
-            "You are making 1 sandwich and need " +
-            slicesNeeded +
-            " slices of bread."
-        );
-    } else {
-        console.log(
-            "You are making " +
-            count +
-            " sandwiches and need " +
-            slicesNeeded +
-            " slices of bread."
-        );
-    }
+    messageElement.textContent = message;
 }
 
-// Output
+function handleButtonClick() {
+    console.log("Button clicked.");
 
-checkIngredients(ingredientsAvailable);
-displaySandwichPlan(sandwichCount);
+    const tips = getCookingTips();
+
+    console.log("Tips loaded:", tips);
+
+    const selectedTip =
+        chooseRandomTip(tips);
+
+    displayTip(selectedTip);
+}
+
+function setupEventListeners() {
+    const button =
+        document.getElementById("recipeBtn");
+
+    console.log("Button found:", button);
+
+    button.addEventListener(
+        "click",
+        handleButtonClick
+    );
+
+    console.log("Event listener attached.");
+}
+
+console.log("Script loaded.");
+
+setupEventListeners();
