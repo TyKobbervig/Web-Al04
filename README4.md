@@ -57,3 +57,15 @@ You are making 3 sandwiches and need 6 slices of bread.
 **What part of programming felt most different from working with HTML and CSS, and what helped you understand it?**
 
 Programming felt different because JavaScript focuses on logic and decision-making, while HTML and CSS focus on structure and visual design. Learning how variables store information, how conditions make decisions, and how functions organize reusable code helped me understand how programs execute step-by-step. Practicing with console output made it easier to follow the flow of the program and see how values changed during execution.
+
+## Instructor Comments/Feedback
+
+### Quality Work
+
+- Your program uses meaningful variables, focused functions, and a clear conditional to check ingredient availability.
+- The sandwich plan correctly calculates bread slices and adjusts its message for one sandwich versus multiple sandwiches.
+- Your reflection clearly explains how practicing with console output helped you understand JavaScript logic and program flow.
+
+### Suggested Improvements
+
+- No improvements were identified for the assigned A4 scope. Continue testing your program with different values as you build on these fundamentals.
